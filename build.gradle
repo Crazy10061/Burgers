@@ -22,7 +22,6 @@ fabricApi {
 
 dependencies {
 	implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
-	implementation "net.fabricmc.fabric-api:fabric-transitive-access-wideners-v1:8.1.18+e2f63d3e5d"
 	implementation "dev.architectury:architectury-fabric:$architectury_version"
 	implementation "me.shedaniel:RoughlyEnoughItems-fabric:$rei_version"
 	// To change the versions see the gradle.properties file
