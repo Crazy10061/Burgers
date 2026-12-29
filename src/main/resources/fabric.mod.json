@@ -1,6 +1,6 @@
 {
 	"schemaVersion": 1,
-	"id": "erstemod",
+	"id": "burgers",
 	"version": "1",
 	"name": "Burgers",
 	"description": "Adds Burgers",
@@ -20,17 +20,17 @@
 	"environment": "*",
 	"entrypoints": {
 		"main": [
-			"net.lordjayda.erstemod.Erstemod"
+			"net.lordjayda.burgers.Burgers"
 		],
 		"client": [
-			"net.lordjayda.erstemod.ErstemodClient"
+			"net.lordjayda.burgers.BurgersClient"
 		],
 		"fabric-datagen": [
-			"net.lordjayda.erstemod.ErstemodDataGenerator"
+			"net.lordjayda.burgers.BurgersDataGenerator"
 		]
 	},
 	"mixins": [
-		"erstemod.mixins.json"	],
+		"burgers.mixins.json"	],
 	"depends": {
 		"fabricloader": ">=0.19.3",
 		"minecraft": "~26.3",
