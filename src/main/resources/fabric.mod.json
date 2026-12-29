@@ -1,7 +1,7 @@
 {
 	"schemaVersion": 1,
 	"id": "burgers",
-	"version": "1",
+	"version": "1.3",
 	"name": "Burgers",
 	"description": "Adds Burgers",
 	"authors": [
@@ -14,6 +14,7 @@
 	],
 	"contact": {
 		"sources": "https://github.com/Lordjayda/Burgers"
+		"Discord": "https://discord.com/invite/R2fuHwFnrz"
 	},
 	"license": "Mit",
 	"icon": "assets/erstemod/icon.png",
@@ -28,13 +29,18 @@
 		"fabric-datagen": [
 			"net.lordjayda.burgers.BurgersDataGenerator"
 		]
+		"rei": [
+			"net.lordjayda.erstemod.rei_integration.ClientREIPlugin"
 	},
 	"mixins": [
 		"burgers.mixins.json"	],
 	"depends": {
-		"fabricloader": ">=0.19.3",
+		"fabricloader": ">=0.20.1",
 		"minecraft": "~26.3",
 		"java": ">=25",
 		"fabric-api": "*"
+	}
+	"suggests": {
+		"roughlyenoughitems": "26.3.825"
 	}
 }
