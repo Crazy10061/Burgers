@@ -1,0 +1,32 @@
+{
+  "parent": "burgers:burgers/root",
+  "criteria": {
+    "LETTUCE": {
+      "conditions": {
+        "items": [
+          {
+            "items": "burgers:raw_patty"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.tutorialmod.cutmeat.description"
+    },
+    "icon": {
+      "id": "burgers:raw_patty"
+    },
+    "title": {
+      "translate": "advancements.tutorialmod.cutmeat.title"
+    }
+  },
+  "requirements": [
+    [
+      "LETTUCE"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

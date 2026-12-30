@@ -1,0 +1,14 @@
+{
+  "type": "burgers:burgering",
+  "buns": [
+    "burgers:bottom_bun",
+    "burgers:top_bun"
+  ],
+  "sauces": [],
+  "ingredients": [
+  ],
+  "result": {
+    "id": "burgers:bun",
+    "count": 1
+  }
+}
