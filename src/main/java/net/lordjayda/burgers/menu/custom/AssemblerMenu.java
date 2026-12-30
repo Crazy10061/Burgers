@@ -28,6 +28,7 @@ import net.minecraft.world.item.component.ItemLore;
 import net.minecraft.world.item.crafting.*;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.entity.BlockEntity;
+import org.jspecify.annotations.NonNull;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -36,7 +37,7 @@ import java.util.Optional;
 public class AssemblerMenu extends AbstractContainerMenu {
     private final Container inventory;
     @Override
-    public void slotsChanged(Container container) {
+    public void slotsChanged(@NonNull Container container) {
         boolean canCraft = !inventory.getItem(0).isEmpty() && !inventory.getItem(8).isEmpty();
 
         if (container == this.inventory && inventory instanceof BlockEntity blockEntity) {
@@ -71,21 +72,21 @@ public class AssemblerMenu extends AbstractContainerMenu {
 
                         List<Component> tooltipList = new ArrayList<>();
 
-                        tooltipList.add(Component.translatable("item.erstemod.burger.ingredients").withColor(TextColor.WHITE).withStyle(ChatFormatting.UNDERLINE));
+                        tooltipList.add(Component.translatable("item.burgers.burger.ingredients").withColor(TextColor.WHITE).withStyle(ChatFormatting.UNDERLINE));
                         if (!newIngredientList.isEmpty()) {
                             newIngredientList.forEach(itemStack -> {
                                 tooltipList.add(itemStack.getDisplayName().plainCopy().withColor(TextColor.GRAY));
                             });
                         } else {
-                            tooltipList.add(Component.translatable("item.erstemod.burger.none").withColor(TextColor.GRAY));
+                            tooltipList.add(Component.translatable("item.burgers.burger.none").withColor(TextColor.GRAY));
                         }
-                        tooltipList.add(Component.translatable("item.erstemod.burger.sauces").withColor(TextColor.WHITE).withStyle(ChatFormatting.UNDERLINE));
+                        tooltipList.add(Component.translatable("item.burgers.burger.sauces").withColor(TextColor.WHITE).withStyle(ChatFormatting.UNDERLINE));
                         if (!newSauceList.isEmpty()) {
                             newSauceList.forEach(itemStack -> {
                                 tooltipList.add(itemStack.getDisplayName().plainCopy().withColor(TextColor.GRAY));
                             });
                         } else {
-                            tooltipList.add(Component.translatable("item.erstemod.burger.none").withColor(TextColor.GRAY));
+                            tooltipList.add(Component.translatable("item.burgers.burger.none").withColor(TextColor.GRAY));
                         }
 
 
@@ -119,8 +120,8 @@ public class AssemblerMenu extends AbstractContainerMenu {
                         newBurger.set(DataComponents.CONSUMABLE, new Consumable((1f+(float) h /10), ItemUseAnimation.EAT, SoundEvents.GENERIC_EAT,true,List.of()));
 
                         tooltipList.add(Component.empty());
-                        tooltipList.add(Component.translatable("item.erstemod.burger.hunger").withColor(TextColor.WHITE).append(String.valueOf(finH)));
-                        tooltipList.add(Component.translatable("item.erstemod.burger.saturation").withColor(TextColor.WHITE).append(String.valueOf(finS)));
+                        tooltipList.add(Component.translatable("item.burgers.burger.hunger").withColor(TextColor.WHITE).append(String.valueOf(finH)));
+                        tooltipList.add(Component.translatable("item.burgers.burger.saturation").withColor(TextColor.WHITE).append(String.valueOf(finS)));
 
                         newBurger.set(DataComponents.LORE, new ItemLore(
                                 tooltipList

@@ -8,7 +8,7 @@ import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.entity.player.Inventory;
 
-public class AssemblerScreen extends AbstractContainerScreen<AssemblerMenu> {
+public class AssemblerScreen extends AbstractContainerScreen<AssemblerMenu>  {
     private static final Identifier TEXTURE = Identifier.fromNamespaceAndPath(Burgers.MOD_ID,
             "textures/gui/assembler/assembler_gui.png");
 
@@ -24,4 +24,5 @@ public class AssemblerScreen extends AbstractContainerScreen<AssemblerMenu> {
         graphics.blit(RenderPipelines.GUI_TEXTURED, TEXTURE, x, y, 0, 0,
                 imageWidth, imageHeight, 256, 256);
     }
+
 }

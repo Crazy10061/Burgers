@@ -15,7 +15,7 @@ public class ModCreativeModeTabs {
     public static final CreativeModeTab burger_tab = Registry.register(BuiltInRegistries.CREATIVE_MODE_TAB,
             Identifier.fromNamespaceAndPath(Burgers.MOD_ID, "burgers"),
             FabricCreativeModeTab.builder().icon(()-> new ItemStack(ModItems.BURGER))
-                            .title(Component.translatable("creativemodetab.erstemod.burgers"))
+                            .title(Component.translatable("creativemodetab.burgers.burgers"))
                             .displayItems((parameters, output) ->{
                                 output.accept(ModItems.BURGER);
                                 output.accept(ModItems.TOMATO);

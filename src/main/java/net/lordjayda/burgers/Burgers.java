@@ -9,14 +9,21 @@ import net.lordjayda.burgers.creativemodetab.ModCreativeModeTabs;
 import net.lordjayda.burgers.menu.ModMenuTypes;
 import net.lordjayda.burgers.villager.ModVillagers;
 import net.lordjayda.burgers.item.ModItems;
+import net.minecraft.resources.Identifier;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
 public class Burgers implements ModInitializer {
-	public static final String MOD_ID = "erstemod";
+	public static final String MOD_ID = "burgers";
+	public static final String MODID = "burgers";
 
 	public static final Logger LOGGER = LoggerFactory.getLogger(MOD_ID);
+	public static Identifier res(String name) {
+		return Identifier.fromNamespaceAndPath(MODID, name);
+	}
+
+
 
 	@Override
 	public void onInitialize() {

@@ -22,6 +22,7 @@ fabricApi {
 
 dependencies {
 	implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+	implementation "me.shedaniel.cloth:basic-math:${project.math_version}"
 	implementation "dev.architectury:architectury-fabric:$architectury_version"
 	implementation "me.shedaniel:RoughlyEnoughItems-fabric:$rei_version"
 	// To change the versions see the gradle.properties file

@@ -13,11 +13,11 @@
 		"jacobnxy"
 	],
 	"contact": {
-		"sources": "https://github.com/Lordjayda/Burgers"
+		"sources": "https://github.com/Lordjayda/Burgers",
 		"Discord": "https://discord.com/invite/R2fuHwFnrz"
 	},
 	"license": "Mit",
-	"icon": "assets/erstemod/icon.png",
+	"icon": "assets/burgers/icon.png",
 	"environment": "*",
 	"entrypoints": {
 		"main": [
@@ -28,10 +28,11 @@
 		],
 		"fabric-datagen": [
 			"net.lordjayda.burgers.BurgersDataGenerator"
+		],
+		"rei_client": [
+			"net.lordjayda.burgers.rei_integration.ClientREIPlugin"
 		]
-		"rei": [
-			"net.lordjayda.erstemod.rei_integration.ClientREIPlugin"
-	},
+			},
 	"mixins": [
 		"burgers.mixins.json"	],
 	"depends": {
@@ -39,8 +40,8 @@
 		"minecraft": "~26.3",
 		"java": ">=25",
 		"fabric-api": "*"
-	}
+	},
 	"suggests": {
 		"roughlyenoughitems": "26.3.825"
-	}
+		}
 }

@@ -1,0 +1,17 @@
+{
+  "type": "burgers:burgering",
+  "buns": [
+    "burgers:bottom_bun",
+    "burgers:top_bun"
+  ],
+  "sauces": [],
+  "ingredients": [
+    "burgers:tomato_slice",
+    "burgers:patty",
+    "burgers:lettuce"
+  ],
+  "result": {
+    "id": "burgers:burger",
+    "count": 1
+  }
+}

@@ -32,7 +32,7 @@ public class ModVillagers {
     private static VillagerProfession registerVillagerProfession(String id, String title, ResourceKey<PoiType> poi,
                                                                  SoundEvent sound, Int2ObjectMap<ResourceKey<TradeSet>> map) {
         return Registry.register(BuiltInRegistries.VILLAGER_PROFESSION, Identifier.fromNamespaceAndPath(Burgers.MOD_ID, id), new VillagerProfession(
-                Component.translatable("villager_profession.erstemod." + id), holder -> holder.is(poi), holder -> holder.is(poi),
+                Component.translatable("villager_profession.burgers." + id), holder -> holder.is(poi), holder -> holder.is(poi),
                 ImmutableSet.of(), ImmutableSet.of(), sound, map));
     }
 

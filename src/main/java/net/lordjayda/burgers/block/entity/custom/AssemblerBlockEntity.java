@@ -52,7 +52,7 @@ public class AssemblerBlockEntity extends BlockEntity implements Container, Exte
 
     @Override
     public @NonNull Component getDisplayName() {
-        return Component.translatable("block.erstemod.assembler.menu");
+        return Component.translatable("block.burgers.assembler.menu");
     }
 
     @Override
@@ -61,7 +61,7 @@ public class AssemblerBlockEntity extends BlockEntity implements Container, Exte
     }
 
     @Override
-    public @NonNull BlockPos getScreenOpeningData(ServerPlayer player) {
+    public @NonNull BlockPos getScreenOpeningData(@NonNull ServerPlayer player) {
         return this.worldPosition;
     }
 
@@ -80,7 +80,7 @@ public class AssemblerBlockEntity extends BlockEntity implements Container, Exte
     }
 
     @Override
-    public @NonNull CompoundTag getUpdateTag(HolderLookup.Provider registries) {
+    public @NonNull CompoundTag getUpdateTag(HolderLookup.@NonNull Provider registries) {
         return saveWithoutMetadata(registries);
     }
 

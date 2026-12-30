@@ -22,7 +22,7 @@ public class ModBlocksLootTableProvider extends FabricBlockLootSubProvider {
 
     @Override
     public void generate() {
-        dropSelf(ModBlocks.CUTTING_BOARD);
+    /*     dropSelf(ModBlocks.CUTTING_BOARD);
         dropSelf(ModBlocks.ASSEMBLER);
         LootItemCondition.Builder isLettuceMaxAge = MatchBlock.blockMatches(
                 this.blocks, lettuce_headcrop, StatePropertiesPredicate.Builder.properties().hasProperty(LettuceCropBlock.AGE, LettuceCropBlock.MAX_AGE)
@@ -35,5 +35,5 @@ public class ModBlocksLootTableProvider extends FabricBlockLootSubProvider {
 
         this.add(tomatocrop, this.createCropDrops(tomatocrop, ModItems.TOMATO, ModItems.TOMATO_SEED, isTomatoMaxAge));
 
-    }
+    */}
 }
