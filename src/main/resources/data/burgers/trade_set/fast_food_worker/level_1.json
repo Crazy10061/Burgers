@@ -1,0 +1,5 @@
+{
+  "amount": 2.0,
+  "random_sequence": "burgers:trade_set/fast_food_worker/level_1",
+  "trades": "#burgers:fast_food_worker/level_1"
+}

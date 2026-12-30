@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "burgers:block/cutting_board",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "burgers:block/cutting_board",
+      "y": 270
+    },
+    "facing=south": {
+      "model": "burgers:block/cutting_board"
+    },
+    "facing=west": {
+      "model": "burgers:block/cutting_board",
+      "y": 90
+    }
+  }
+}
